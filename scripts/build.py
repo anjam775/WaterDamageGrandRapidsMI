@@ -117,16 +117,23 @@ def glossary_link(html, limit=4):
     done = len(re.findall(r'href="/glossary/#', html))
     used = set()
     parts = re.split(r"(<[^>]+>)", html)
-    in_p = in_a = 0
+    in_p = in_a = in_box = in_list = 0
     for i, part in enumerate(parts):
         if part.startswith("<"):
             tag = part.lower()
-            if tag.startswith("<p"): in_p += 1
-            elif tag.startswith("</p"): in_p -= 1
+            # Plain <p> and body lists only: skip hero leads, notes, cards and call boxes.
+            if tag == "<p>": in_p = 1
+            elif tag == "</p>": in_p = 0
+            elif tag in ('<ul class="checks">', '<ol class="steps">'): in_list = 1
+            elif tag in ("</ul>", "</ol>"): in_list = 0
+            elif tag == "<li>" and in_list: in_p = 1
+            elif tag == "</li>": in_p = 0
+            elif tag == '<div class="cta-box">' or tag.startswith('<div class="card'): in_box = 1
+            elif tag == "</div>": in_box = 0
             elif tag.startswith("<a "): in_a += 1
             elif tag.startswith("</a"): in_a -= 1
             continue
-        if not in_p or in_a or done >= limit:
+        if not in_p or in_a or in_box or done >= limit:
             continue
         for g in terms:
             if done >= limit:
@@ -146,6 +153,7 @@ FOOTER_LINKS = [
     ("/services/", "Services"),
     ("/locations/", "Locations"),
     ("/blog/", "Guides"),
+    ("/glossary/", "Glossary"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
     ("/disclaimer/", "Disclaimer"),
@@ -439,6 +447,8 @@ def render(meta, body):
         body = head + body.replace("{{AUTHOR}}", author)
         body = body.replace("{{RELATED_POSTS}}", post_cards(pm.get("related", [])))
         body = glossary_link(body)
+    elif meta.get("service") or meta.get("place") or path == "/":
+        body = glossary_link(body, 3)
     if meta.get("faq"):
         graph.append({
             "@type": "FAQPage",
@@ -522,15 +532,15 @@ def make_cover(m):
     from PIL import Image
     out = OUT / m["path"].strip("/")
     out.mkdir(parents=True, exist_ok=True)
-    lines = textwrap.wrap(_h.unescape(m["h1"]), 30)[:3]
-    tspans = "".join(f'<tspan x="80" dy="{0 if i == 0 else 76}">{_h.escape(l)}</tspan>' for i, l in enumerate(lines))
+    lines = textwrap.wrap(_h.unescape(m["h1"]), 27)[:4]
+    tspans = "".join(f'<tspan x="80" dy="{0 if i == 0 else 70}">{_h.escape(l)}</tspan>' for i, l in enumerate(lines))
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
 <rect width="1200" height="630" fill="#232a5c"/><path d="M0 560c100-50 200-50 300 0s200 50 300 0 200-50 300 0 200 50 300 0v70H0z" fill="#34409a"/>
 <path d="M0 585c100-40 200-40 300 0s200 40 300 0 200-40 300 0 200 40 300 0" fill="none" stroke="#ff9a6b" stroke-width="7"/>
 <path transform="translate(0 340)" d="M1070 60c30 39 48 64 48 88a48 48 0 0 1-96 0c0-24 18-49 48-88z" fill="#8fd0f2"/>
 <rect x="80" y="70" width="{44 + 16*len(_h.unescape(m["post"]["category"]))}" height="46" rx="23" fill="#ff9a6b"/>
 <text x="100" y="101" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#232a5c">{m["post"]["category"]}</text>
-<text x="80" y="220" font-family="DejaVu Sans" font-size="62" font-weight="bold" fill="#ffffff">{tspans}</text>
+<text x="80" y="220" font-family="DejaVu Sans" font-size="58" font-weight="bold" fill="#ffffff">{tspans}</text>
 <text x="80" y="490" font-family="DejaVu Sans" font-size="28" fill="#ff9a6b" font-weight="bold">Rapids Water Cleanup · Guides</text>
 </svg>'''
     svg_path = out / "cover.svg"

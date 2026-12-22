@@ -42,6 +42,19 @@ Volumes are Semrush totals for "water damage" + town. "0" means Semrush has no d
 
 "Who pays for a sewer backup" had no Semrush data, so the guide targets "is city responsible for sewer backup". The frozen pipe keyword moved from the burst pipe page to the guide to avoid overlap; the burst pipe page keeps "burst pipe water damage".
 
+## Build 4: glossary and guides 5 to 8 (built 2026-12-22)
+
+| URL | Primary keyword (vol / KD) | Secondary | Supports | Competitor (est. words) | Ours |
+|---|---|---|---|---|---|
+| /blog/water-damage-restoration-cost/ | water damage restoration cost (1,000 / 20) | how much does water damage restoration cost (140 / 14), ...per square foot (110 / 22), ...calculator (110 / 6), typical cost (90 / 19) | Home, water damage repair | HomeGuide ~1,800, Angi ~2,300 | ~1,990 |
+| /blog/how-long-does-water-damage-take-to-dry/ | how long does it take to dry out water damage (30 / 9) | how long does drywall take to dry after water damage (20), how long does water damage take to dry (20) | Emergency water removal | SERVPRO ~1,400 | ~1,780 |
+| /blog/does-insurance-cover-burst-pipes/ | does homeowners insurance cover burst pipes (210 / 47) | ...from freezing (70 / 24), does home insurance cover pipe bursts (140 / 14), does flood insurance cover burst pipes (140 / 19) | Burst pipe water damage | Bob Vila page would not load the right article, so no benchmark | ~1,800 |
+| /blog/ice-dam-water-damage/ | ice dam water damage (40 / 60) | ice dam water damage repair (40 / 0), does homeowners insurance cover water damage from ice dams (30) | Water damage repair | Not benchmarked | ~1,860 |
+| /glossary/ | n/a | 60 terms | Every page | Peoria site: 55 terms | 60 terms |
+
+**Pricing rule:** the cost guide prints no dollar averages, because the site says it does not publish prices and LeadSmart reviews that wording. It explains the cost factors and links to the published national figures. If LeadSmart allows cited averages, add them to the first section.
+
 ## Later builds
-- Build 4: glossary (50+ terms), "Last checked" link review, and guides 5 to 8. Ideas: how much water damage restoration costs and what drives it (no invented prices); how long water damage takes to dry; does homeowners insurance cover burst pipes; ice dam water damage in Michigan.
-- Build 5: review Search Console data after 60 days, then refresh pages.
+- Build 5 (after launch): submit the sitemap, then review Search Console data after about 60 days and refresh pages by query.
+- Guide ideas still open: mold after water damage in Michigan; what to do in the first hour. Check keywords first.
+- Recheck all source links at the first refresh.

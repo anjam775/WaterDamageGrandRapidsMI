@@ -32,3 +32,11 @@ Every step is logged here, newest last.
 | 26 | 2026-12-22 | Build 3: correction | Build 2 listed city utility phone numbers, which breaks the one-phone rule | Replaced with links to each utility page; audit now flags any other number | Audit |
 | 27 | 2026-12-22 | Build 3: audit | Automated audit, reading level, link count, browser check at 360, 768 and 1280 px | Two guides extended to competitor length; fixed unreadable card labels and cover overlap. Final: 0 issues | Push |
 | 28 | 2026-12-22 | Build 3: push | All files committed and pushed to `main` | Build 3 in repo | Build 4: glossary and guides 5 to 8 |
+| 29 | 2026-12-22 | Build 4: keywords | Semrush website: restoration cost, drying time, burst pipe insurance, ice dams | "water damage restoration cost" is the largest term so far: 1,000/mo, KD 20 | Sources |
+| 30 | 2026-12-22 | Build 4: sources and benchmarks | Opened NAIC, Michigan DIFS, Connecticut and Minnesota state pages, Minnesota Extension, EPA, HomeGuide, Angi, SERVPRO, PuroClean, ServiceMaster, R&R magazine and PropertyCasualty360 | Bob Vila page returned a different article, so it was not used | Guides |
+| 31 | 2026-12-22 | Build 4: pricing decision | Cost guide has no dollar averages, in line with the site wording that it does not publish prices | Links to HomeGuide and Angi instead. Can change if LeadSmart allows it | Guides |
+| 32 | 2026-12-22 | Build 4: guides | Cost, drying time, burst pipe insurance and ice dam guides, with covers and schema | 4 new guides, 8 in total | Glossary |
+| 33 | 2026-12-22 | Build 4: glossary | 60 terms with automatic links and DefinedTermSet schema | Page built at /glossary/, linked in every footer | Links |
+| 34 | 2026-12-22 | Build 4: internal links | Guide links added on home, all service pages, 5 area pages and older guides | 8 to 13 in-text links per guide | Audit |
+| 35 | 2026-12-22 | Build 4: audit | Automated audit, reading level, glossary links, browser check at 360, 768 and 1280 px | Fixed cover titles running off the edge and glossary links inside cards. Final: 0 issues | Push |
+| 36 | 2026-12-22 | Build 4: push | All files committed and pushed to `main` | Build 4 in repo | Launch: domain, phone, hosting, LeadSmart review |

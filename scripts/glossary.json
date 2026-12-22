@@ -1,0 +1,302 @@
+[
+ {
+  "term": "Additional living expense",
+  "def": "Homeowners coverage that pays for a hotel, meals and similar extra costs when a covered loss makes the house unlivable.",
+  "link": "/blog/does-insurance-cover-burst-pipes/"
+ },
+ {
+  "term": "Adjuster",
+  "def": "The person who inspects the damage for the insurance company and works out what the policy pays.",
+  "link": "/blog/does-insurance-cover-sump-pump-failure/"
+ },
+ {
+  "term": "Air mover",
+  "def": "A strong, low fan that pushes air across wet floors and walls so that moisture evaporates faster.",
+  "link": "/services/emergency-water-removal/"
+ },
+ {
+  "term": "Air scrubber",
+  "def": "A machine that pulls room air through filters to trap dust and mold spores during cleanup.",
+  "link": "/services/sewage-backup-cleanup/"
+ },
+ {
+  "term": "Antimicrobial",
+  "def": "A product used on cleaned surfaces to kill or slow bacteria and mold. It does not replace cleaning or drying.",
+  "link": "/services/sewage-backup-cleanup/"
+ },
+ {
+  "term": "Backwater valve",
+  "def": "A valve on a sewer line that lets waste flow out and closes if it tries to come back in.",
+  "link": "/blog/is-city-responsible-for-sewer-backup/"
+ },
+ {
+  "term": "Battery backup pump",
+  "def": "A second sump pump that runs from a battery when the power goes out or the main pump fails.",
+  "link": "/services/sump-pump-failure-cleanup/"
+ },
+ {
+  "term": "Blower door test",
+  "def": "A test that uses a large fan in a doorway to find air leaks in a house. It helps to track down the cause of ice dams.",
+  "link": "/blog/ice-dam-water-damage/"
+ },
+ {
+  "term": "Bound water",
+  "def": "Moisture held inside dense materials such as hardwood or plaster. It is slow to dry and needs special methods.",
+  "link": "/blog/how-long-does-water-damage-take-to-dry/"
+ },
+ {
+  "term": "Category 1 water",
+  "def": "Clean water from a source such as a supply pipe. It can become more contaminated if it sits.",
+  "link": "/blog/water-damage-restoration-cost/"
+ },
+ {
+  "term": "Category 2 water",
+  "def": "Gray water with some contamination, such as from a washing machine or dishwasher.",
+  "link": "/blog/water-damage-restoration-cost/"
+ },
+ {
+  "term": "Category 3 water",
+  "def": "Black water that is heavily contaminated, such as sewage or river flooding. Soft materials it touches are usually thrown out.",
+  "link": "/services/sewage-backup-cleanup/"
+ },
+ {
+  "term": "Check valve",
+  "def": "A one-way valve on the sump discharge pipe that stops pumped water from falling back into the pit.",
+  "link": "/services/sump-pump-failure-cleanup/"
+ },
+ {
+  "term": "Class of water damage",
+  "def": "A scale from 1 to 4 that describes how much water was absorbed and how hard it will be to dry.",
+  "link": "/blog/water-damage-restoration-cost/"
+ },
+ {
+  "term": "Cleanout",
+  "def": "A capped pipe that gives access to the sewer line for clearing or inspecting it.",
+  "link": "/blog/is-city-responsible-for-sewer-backup/"
+ },
+ {
+  "term": "Containment",
+  "def": "Plastic sheeting and controlled airflow that keep dust, spores or sewage residue inside the work area.",
+  "link": "/services/sewage-backup-cleanup/"
+ },
+ {
+  "term": "Contents",
+  "def": "The belongings in a home, such as furniture and clothing, as opposed to the building itself.",
+  "link": "/blog/water-damage-restoration-cost/"
+ },
+ {
+  "term": "Cupping",
+  "def": "A change in wood flooring where the edges of each board rise above the center because the bottom is wetter than the top.",
+  "link": "/services/water-damage-repair/"
+ },
+ {
+  "term": "Curb stop",
+  "def": "The underground shutoff valve on a water service line, usually near the street. It often marks where the owner's responsibility begins.",
+  "link": "/blog/frozen-pipes-grand-rapids/"
+ },
+ {
+  "term": "Declarations page",
+  "def": "The summary at the front of an insurance policy that lists limits, deductibles and endorsements.",
+  "link": "/blog/does-insurance-cover-sump-pump-failure/"
+ },
+ {
+  "term": "Deductible",
+  "def": "The part of a covered loss that you pay before the insurer pays the rest.",
+  "link": "/blog/water-damage-restoration-cost/"
+ },
+ {
+  "term": "Dehumidifier",
+  "def": "A machine that removes water vapor from the air, so wet materials can keep releasing moisture.",
+  "link": "/blog/how-long-does-water-damage-take-to-dry/"
+ },
+ {
+  "term": "Delamination",
+  "def": "The separation of layers in plywood, laminate or carpet after they get wet.",
+  "link": "/services/water-damage-repair/"
+ },
+ {
+  "term": "DIFS",
+  "def": "The Michigan Department of Insurance and Financial Services. It regulates insurers and takes consumer complaints.",
+  "link": "/blog/does-insurance-cover-burst-pipes/"
+ },
+ {
+  "term": "Discharge line",
+  "def": "The pipe that carries water from the sump pump to the outside. It can freeze or clog at the outlet.",
+  "link": "/services/sump-pump-failure-cleanup/"
+ },
+ {
+  "term": "Dry standard",
+  "def": "The normal moisture level of a material in a part of the house that did not get wet. It is the target for drying.",
+  "link": "/blog/how-long-does-water-damage-take-to-dry/"
+ },
+ {
+  "term": "Drying log",
+  "def": "A daily record of moisture and humidity readings. It shows progress and supports an insurance claim.",
+  "link": "/blog/how-long-does-water-damage-take-to-dry/"
+ },
+ {
+  "term": "Efflorescence",
+  "def": "White, powdery mineral deposits left on concrete or block when water passes through and evaporates.",
+  "link": "/services/flooded-basement-cleanup/"
+ },
+ {
+  "term": "Endorsement",
+  "def": "An add-on that changes an insurance policy, also called a rider. Water backup coverage is a common one.",
+  "link": "/blog/does-insurance-cover-sump-pump-failure/"
+ },
+ {
+  "term": "Float switch",
+  "def": "The part of a sump pump that rises with the water and turns the pump on. A stuck float is a common reason for failure.",
+  "link": "/services/sump-pump-failure-cleanup/"
+ },
+ {
+  "term": "Flood insurance",
+  "def": "A separate policy for water that rises from outside, such as a river or heavy runoff. It does not cover indoor plumbing leaks.",
+  "link": "/blog/does-insurance-cover-burst-pipes/"
+ },
+ {
+  "term": "Floor drain",
+  "def": "A drain in the basement floor. It is often the lowest opening in the house, so sewer backups tend to appear there first.",
+  "link": "/services/sewage-backup-cleanup/"
+ },
+ {
+  "term": "Footing drain",
+  "def": "A pipe laid beside the foundation that collects groundwater. In older Grand Rapids homes it may still connect to the sewer.",
+  "link": "/services/sump-pump-failure-cleanup/"
+ },
+ {
+  "term": "Groundwater",
+  "def": "Water held in the soil. When the level rises, it can push into a basement through cracks and joints.",
+  "link": "/locations/grandville/"
+ },
+ {
+  "term": "HEPA filter",
+  "def": "A fine filter that traps very small particles, including mold spores. It is used in vacuums and air scrubbers.",
+  "link": "/services/sewage-backup-cleanup/"
+ },
+ {
+  "term": "Hydrostatic pressure",
+  "def": "The force of water in the soil against a foundation. It drives water through cracks and floor joints.",
+  "link": "/services/flooded-basement-cleanup/"
+ },
+ {
+  "term": "Ice dam",
+  "def": "A ridge of ice at the roof edge that traps melting snow and forces water under the shingles.",
+  "link": "/blog/ice-dam-water-damage/"
+ },
+ {
+  "term": "Knee wall",
+  "def": "A short wall under a sloped roof, common in story-and-a-half houses. The cold space behind it is prone to frozen pipes.",
+  "link": "/blog/frozen-pipes-grand-rapids/"
+ },
+ {
+  "term": "Main shutoff",
+  "def": "The valve that stops all water entering the house. It is usually near the meter.",
+  "link": "/services/burst-pipe-water-damage/"
+ },
+ {
+  "term": "Mitigation",
+  "def": "The first stage of the work: stopping the damage, removing water and drying. Repairs come later.",
+  "link": "/blog/water-damage-restoration-cost/"
+ },
+ {
+  "term": "Moisture content",
+  "def": "The amount of water in a material, given as a percentage. Meters read it in wood and drywall.",
+  "link": "/blog/how-long-does-water-damage-take-to-dry/"
+ },
+ {
+  "term": "Moisture map",
+  "def": "A sketch of the home that marks wet areas and readings, used to plan drying and check progress.",
+  "link": "/services/emergency-water-removal/"
+ },
+ {
+  "term": "Moisture meter",
+  "def": "A tool that measures dampness inside materials, by using pins or by scanning the surface.",
+  "link": "/blog/how-to-dry-out-a-flooded-basement/"
+ },
+ {
+  "term": "Mold remediation",
+  "def": "The removal of mold and moldy material, along with fixing the moisture that caused it.",
+  "link": "/services/flooded-basement-cleanup/"
+ },
+ {
+  "term": "Relative humidity",
+  "def": "How much moisture the air holds compared with the most it could hold at that temperature. The EPA suggests keeping it below 60 percent indoors.",
+  "link": "/blog/how-long-does-water-damage-take-to-dry/"
+ },
+ {
+  "term": "Rim joist",
+  "def": "The framing at the outer edge of a floor, where it meets the foundation. Pipes near it can freeze.",
+  "link": "/blog/frozen-pipes-grand-rapids/"
+ },
+ {
+  "term": "Sanitary sewer",
+  "def": "The pipe system that carries household waste. It is separate from the storm drains in the street.",
+  "link": "/blog/is-city-responsible-for-sewer-backup/"
+ },
+ {
+  "term": "Seepage",
+  "def": "Slow entry of water through walls or floors. Standard homeowners policies generally leave it out.",
+  "link": "/services/flooded-basement-cleanup/"
+ },
+ {
+  "term": "Sewer lateral",
+  "def": "The pipe that runs from a house to the public sewer main. The owner is often responsible for it.",
+  "link": "/blog/is-city-responsible-for-sewer-backup/"
+ },
+ {
+  "term": "Subfloor",
+  "def": "The wood or concrete layer under the finished floor. It can stay wet long after the surface dries.",
+  "link": "/services/water-damage-repair/"
+ },
+ {
+  "term": "Submersible pump",
+  "def": "A pump that works under water. It is used to empty deep water from a basement.",
+  "link": "/services/flooded-basement-cleanup/"
+ },
+ {
+  "term": "Sump pit",
+  "def": "The hole in the basement floor where groundwater collects so that a pump can remove it. Also called a sump basin.",
+  "link": "/services/sump-pump-failure-cleanup/"
+ },
+ {
+  "term": "Surface water",
+  "def": "Rain or snowmelt that flows over the ground. Insurers often treat it as flooding.",
+  "link": "/locations/walker/"
+ },
+ {
+  "term": "Tear-out",
+  "def": "Cutting out wet drywall, flooring or insulation that cannot be saved, or opening a wall to reach a pipe.",
+  "link": "/services/water-damage-repair/"
+ },
+ {
+  "term": "Thermal camera",
+  "def": "A camera that shows temperature differences. Cool spots can point to hidden water, which a meter then confirms.",
+  "link": "/services/emergency-water-removal/"
+ },
+ {
+  "term": "Truck-mounted extractor",
+  "def": "A powerful vacuum system in a vehicle that removes large amounts of water through long hoses.",
+  "link": "/services/emergency-water-removal/"
+ },
+ {
+  "term": "Vapor barrier",
+  "def": "A plastic or coated layer that slows moisture movement in walls and floors. It can also trap water after a leak.",
+  "link": "/services/water-damage-repair/"
+ },
+ {
+  "term": "Water backup coverage",
+  "def": "An insurance add-on for water that comes up through drains or overflows from a sump.",
+  "link": "/blog/is-city-responsible-for-sewer-backup/"
+ },
+ {
+  "term": "Wet vacuum",
+  "def": "A vacuum built to handle liquid. Never use a household vacuum on water.",
+  "link": "/blog/how-to-dry-out-a-flooded-basement/"
+ },
+ {
+  "term": "Wicking",
+  "def": "The way water climbs through drywall, wood or fabric. It is why a wall can be wet well above the puddle.",
+  "link": "/services/flooded-basement-cleanup/"
+ }
+]

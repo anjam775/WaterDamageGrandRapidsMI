@@ -1,6 +1,6 @@
 # STATUS: Rapids Water Cleanup (waterdamagegrandrapidsmi.com)
 
-**Last updated:** 2026-12-22 · **Current build:** Build 3 complete · **Repo:** github.com/anjam775/WaterDamageGrandRapidsMI
+**Last updated:** 2026-12-22 · **Current build:** Build 4 complete · **Repo:** github.com/anjam775/WaterDamageGrandRapidsMI
 
 ## Project at a glance
 
@@ -18,25 +18,26 @@
 | Hosting | Cloudflare Pages: no build command, output directory `public` (not connected yet) |
 | Form | Contact form to `/api/lead` to Resend. Needs `RESEND_API_KEY` and `LEAD_TO_EMAIL` |
 
-## Previous step: Build 2, location pages (done)
-Locations hub plus Wyoming, Kentwood, Walker, Grandville, East Grand Rapids, Hudsonville and Jenison (about 1,000 to 1,180 words each, 96 to 97% unique).
+## Previous step: Build 3, guides 1 to 4 (done)
+Guide hub plus sump pump insurance, sewer backup responsibility, drying a flooded basement and frozen pipes.
 
-## Current step: Build 3, guides (done)
-Guide hub plus 4 guides. The site now has 28 pages, with 27 URLs in the sitemap.
+## Current step: Build 4, glossary and guides 5 to 8 (done)
+The site now has 33 pages, with 32 URLs in the sitemap.
 
-| Guide | Words | Reading grade |
+| Page | Words | Reading grade |
 |---|---|---|
-| Does homeowners insurance cover sump pump failure in Michigan? | 1,750 | 6 |
-| Is the city responsible for a sewer backup? | 1,753 | 6 |
-| How to dry out a flooded basement | 2,112 | 5 |
-| Frozen pipes in Grand Rapids | 1,983 | 5 |
+| Water damage restoration cost | ~1,990 | 6 |
+| How long water damage takes to dry | ~1,780 | 5 |
+| Does homeowners insurance cover burst pipes in Michigan? | ~1,800 | 6 |
+| Ice dam water damage | ~1,860 | 5 |
+| Glossary, 60 terms | ~1,850 | 9 |
 
-Also done: Guides added to the menu and footer; guide cards on every service page; 6 or 7 in-text links to each guide; utility phone numbers replaced with links, so (800) 555-0199 is the only phone number on the site; the audit now checks for this.
+Also done: Glossary added to the footer; first mentions of glossary terms link automatically on guides, service pages, area pages and the home page; the 8 guides are cross-linked, with 8 to 13 in-text links to each; guide hub regrouped into insurance, cost and drying, and winter leaks.
 
 Checks: audit 0 issues; no horizontal scroll or console errors at 360, 768 and 1280 px.
 
-## Coming next: Build 4, glossary and guides 5 to 8
-Glossary of 50+ terms linked from every page, then guides on cost factors, drying time, burst pipe insurance and ice dams (keywords to be checked first).
+## Coming next: launch
+The planned content is complete. The next step is to put the site live, using the list below. After that, Build 5 is a review of real search data.
 
 ## Needed from owner before launch
 1. LeadSmart: do sump failure and basement groundwater calls qualify? What is the rate, and what makes a call payable?
