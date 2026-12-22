@@ -1,0 +1,56 @@
+<!--META
+{
+ "path": "/contact/",
+ "priority": "0.6",
+ "pageType": "ContactPage",
+ "crumbs": [["/contact/", "Contact"]],
+ "title": "Contact Rapids Water Cleanup | Call {{PHONE}}",
+ "description": "Call {{PHONE}} to be connected with a local water damage provider in Grand Rapids, MI, or send a short request with the form."
+}
+-->
+<section class="hero">
+  <div class="wrap">
+    <h1>Contact {{BRAND}}</h1>
+    <p class="lead">The fastest way to reach a local water damage provider in Grand Rapids is to call.</p>
+    {{CALL_BUTTON_LIGHT}}
+  </div>
+</section>
+<section class="section">
+  <div class="wrap two-col">
+    <div>
+      <h2>Call about water damage</h2>
+      <p>Phone: <a href="tel:{{TEL}}"><strong>{{PHONE}}</strong></a></p>
+      <p>When you call, it helps to have:</p>
+      <ul class="checks">
+        <li>Your ZIP code</li>
+        <li>Where the water came from, and whether it has stopped</li>
+        <li>Roughly how deep it is and which rooms are wet</li>
+        <li>Whether the power to the wet area is off</li>
+      </ul>
+      <p class="note">{{BRAND}} is a referral service. Calls may be connected to independent, participating local providers and may be recorded for quality and training.</p>
+    </div>
+    <div>
+      <h2>Send a request</h2>
+      <p>Prefer to write? Send the details below and a local provider may follow up. For standing water, please call instead.</p>
+      <form id="lead-form" class="form" method="post" action="/api/lead" novalidate>
+        <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+        <div><label for="f-zip">ZIP code</label><input id="f-zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" required></div>
+        <div><label for="f-issue">What is happening?</label>
+          <select id="f-issue" name="issue">
+            <option>Flooded basement</option>
+            <option>Sump pump failure</option>
+            <option>Burst or leaking pipe</option>
+            <option>Sewage backup</option>
+            <option>Water damage repair</option>
+            <option>Other</option>
+          </select></div>
+        <div><label for="f-msg">Details</label><textarea id="f-msg" name="message" rows="4"></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+        <p class="note">By sending this form you agree that {{BRAND}} may share your details with an independent local provider so it can contact you about your request. See the <a href="/privacy-policy/">privacy policy</a>.</p>
+        <button class="btn btn-call" type="submit">Send request</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
