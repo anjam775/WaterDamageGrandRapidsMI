@@ -18,3 +18,9 @@ Every step is logged here, newest last.
 | 12 | 2026-12-22 | Build 1: pages | Home, services hub, 6 service pages, about, contact, 5 legal and policy pages, 404 | 16 pages, 15 URLs in sitemap | Audit |
 | 13 | 2026-12-22 | Build 1: audit | Automated audit, duplicate sentence scan, reading level, browser check at 360, 768 and 1280 px | Fixed 7 issues (home title length, diagram title, 5 license wording uses), heading spacing, card grid and diagram caption. Final: 0 issues | Push |
 | 14 | 2026-12-22 | Build 1: push | All files committed and pushed to `main` | Build 1 in repo | Build 2: location pages |
+| 15 | 2026-12-22 | Build 2: demand check | Semrush website, "water damage" + town | Grandville 110, Jenison 60, Kentwood 20; Wyoming, Walker, East Grand Rapids and Hudsonville show 0 | Local research |
+| 16 | 2026-12-22 | Build 2: local research | City and township utility pages, Buck Creek gauge, FOX 17 reports (2013, February and March 2026), Walker engineer podcast | Sewer utility, claim rules and flood pattern recorded per town. No phone number found for Grandville or Hudsonville public works | Pages |
+| 17 | 2026-12-22 | Build 2: pages | Locations hub, Wyoming, Kentwood, Walker, Grandville, East Grand Rapids, Hudsonville and Jenison | 23 pages, 22 URLs in sitemap; 96 to 97% unique | Links |
+| 18 | 2026-12-22 | Build 2: correction | Build 1 sewage page told Walker owners not to use Grand Rapids 311. Walker is on Grand Rapids sewers | Text corrected and linked to the areas table | Audit |
+| 19 | 2026-12-22 | Build 2: audit | Automated audit, uniqueness, inbound links, browser check at 360, 768 and 1280 px | Fixed 2 banned words, one broken sentence, leftover green footer color, phone table layout. Final: 0 issues | Push |
+| 20 | 2026-12-22 | Build 2: push | All files committed and pushed to `main` | Build 2 in repo | Build 3: blog hub and 4 guides |

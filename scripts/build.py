@@ -38,6 +38,7 @@ SITE = {
 NAV = [
     ("/", "Home"),
     ("/services/", "Services"),
+    ("/locations/", "Locations"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
 ]
@@ -51,15 +52,22 @@ SERVICES = [
     ("sewage-backup-cleanup", "Sewage backup cleanup", "Safe removal of contaminated water and materials after a drain or sewer backup."),
     ("water-damage-repair", "Water damage repair", "Drywall, ceiling, floor and trim repair once the structure is dry."),
 ]
-# Areas: (slug, label, short description). Linked when the page is built (Build 2).
+# Location pages: (slug, label, short description). "grand-rapids" is the home page.
 LOCATIONS = [
-    ("grand-rapids", "Grand Rapids", ""),
-    ("east-grand-rapids", "East Grand Rapids", ""),
-    ("wyoming", "Wyoming", ""),
-    ("kentwood", "Kentwood", ""),
-    ("walker", "Walker", ""),
-    ("grandville", "Grandville", ""),
+    ("grand-rapids", "Grand Rapids", "The home page covers the city itself."),
+    ("wyoming", "Wyoming", "Buck Creek, postwar basements and a city that checks its side of a backup at no charge."),
+    ("kentwood", "Kentwood", "Finished basements, condos and businesses, with sewer service split at Breton Avenue."),
+    ("walker", "Walker", "Flash floods, walkout basements and the Turner Avenue riverfront."),
+    ("grandville", "Grandville", "Where Buck Creek meets the Grand River and groundwater pushes up."),
+    ("east-grand-rapids", "East Grand Rapids", "Plaster, hardwood and clay sewer lines around Reeds Lake."),
+    ("hudsonville-jenison", "Hudsonville and Jenison", "Hard-working sump pumps in Georgetown Township, Ottawa County."),
 ]
+
+
+def loc_href(slug):
+    return "/" if slug == "grand-rapids" else f"/locations/{slug}/"
+
+
 BUILT = set()  # filled in main() with every built path
 POSTS = []     # list of post meta dicts, filled in main()
 GLOSSARY = json.loads((ROOT / "scripts" / "glossary.json").read_text()) if (ROOT / "scripts" / "glossary.json").exists() else []
@@ -135,6 +143,7 @@ def glossary_link(html, limit=4):
     return "".join(parts)
 FOOTER_LINKS = [
     ("/services/", "Services"),
+    ("/locations/", "Locations"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
     ("/disclaimer/", "Disclaimer"),
@@ -195,7 +204,7 @@ def unlink_unbuilt(html):
 def area_pills():
     items = []
     for slug, label, _ in LOCATIONS:
-        href = f"/locations/{slug}/"
+        href = loc_href(slug)
         items.append(f'<li><a href="{href}">{label}</a></li>' if href in BUILT else f"<li>{label}</li>")
     return '<ul class="pill-list">' + "".join(items) + "</ul>"
 
@@ -204,7 +213,7 @@ def location_cards(slugs):
     out = []
     for slug in slugs:
         s = next(x for x in LOCATIONS if x[0] == slug)
-        href = f"/locations/{slug}/"
+        href = loc_href(slug)
         title = f'<a href="{href}">{s[1]}</a>' if href in BUILT else s[1]
         out.append(f'<div class="card"><h3>{title}</h3><p>{s[2]}</p></div>')
     return '<div class="cards">' + "".join(out) + "</div>"
@@ -283,7 +292,7 @@ def footer():
     </div>
     <nav aria-label="Footer"><h2 class="foot-h">Company</h2><ul class="foot-links">{links}</ul></nav>
     <div><h2 class="foot-h">Service area</h2>
-      <p>Grand Rapids, Michigan and nearby Kent County communities, including East Grand Rapids, Wyoming, Kentwood, Walker and Grandville.</p>
+      <p>Grand Rapids, Michigan, plus Wyoming, Kentwood, Walker, Grandville, East Grand Rapids, Hudsonville and Jenison. See <a href="/locations/">all areas</a>.</p>
     </div>
   </div>
   <div class="wrap">{disclosure()}
@@ -388,7 +397,7 @@ def render(meta, body):
             "url": url,
             "provider": {"@id": d + "/#business"},
             "areaServed": {k: v for k, v in {"@type": pl.get("type", "Place"), "name": pl["name"], "sameAs": pl.get("sameAs"),
-                           "containedInPlace": {"@type": "AdministrativeArea", "name": "Kent County"}}.items() if v},
+                           "containedInPlace": {"@type": "AdministrativeArea", "name": pl.get("county", "Kent County")}}.items() if v},
             "availableChannel": {"@type": "ServiceChannel", "servicePhone": {"@type": "ContactPoint", "telephone": SITE["phone_tel"], "contactType": "customer service"}},
         })
     if meta.get("sources"):

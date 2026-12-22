@@ -17,18 +17,19 @@ Volumes and difficulty (KD): Semrush US, read from the Semrush website on 2026-1
 
 **Cannibalization guard:** home = the whole restoration topic; flooded basement = all below-grade causes; sump page = pump failure only; water removal = extraction and drying on any floor; repair = rebuild after drying.
 
-## Build 2: location pages (planned, demand still to be checked)
+## Build 2: location pages (built 2026-12-22)
 
-Top payout per ZIP from Helpful-tortoise, water-damage offer, 2026-12-22. Guidance only, not a guaranteed rate.
+Volumes are Semrush totals for "water damage" + town. "0" means Semrush has no data, not that nobody searches. Payouts are the Helpful-tortoise water-damage top payout, guidance only.
 
-| Page | ZIPs seen in coverage | Top payout |
-|---|---|---|
-| Wyoming | 49509, 49519 | $253 |
-| Kentwood | shares 49508, 49512, 49548 | $253 |
-| Walker | shares 49504, 49534, 49544 | $253 |
-| Grandville | 49418 | $253 |
-| East Grand Rapids | shares 49506 | $253 |
-| Hudsonville and Jenison | 49426, 49428 | $263 |
+| URL | Volume (all variants) | ZIPs | Top payout | Angle |
+|---|---|---|---|---|
+| /locations/ | n/a | all | n/a | Who to call for a sewer backup, by address |
+| /locations/grandville/ | 110 | 49418 | $253 | Buck Creek, groundwater, 2026 main break claims |
+| /locations/hudsonville-jenison/ | 60 (Jenison) + 0 (Hudsonville) | 49426, 49428 | $263 | Sump pumps, township inspections, March 2026 storm |
+| /locations/kentwood/ | 20 | 49508, 49512, 49548 | $253 | Finished basements, condos, Breton Avenue sewer split |
+| /locations/wyoming/ | 0 | 49509, 49519 | $253 | Buck Creek, city-run sewers, postwar basements |
+| /locations/walker/ | 0 | 49534, 49544, part of 49504 | $253 | Flash floods, walkouts, Turner Avenue |
+| /locations/east-grand-rapids/ | 0 | 49506 | $253 | Plaster, hardwood, clay laterals |
 
 ## Later builds
 - Build 3: blog hub and first 4 guides. Ideas: who pays for a sewer backup in Grand Rapids (45-day rule); does insurance cover sump pump failure in Michigan; how to dry a basement; frozen pipe prevention.

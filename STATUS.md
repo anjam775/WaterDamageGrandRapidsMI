@@ -1,6 +1,6 @@
 # STATUS: Rapids Water Cleanup (waterdamagegrandrapidsmi.com)
 
-**Last updated:** 2026-12-22 · **Current build:** Build 1 complete · **Repo:** github.com/anjam775/WaterDamageGrandRapidsMI
+**Last updated:** 2026-12-22 · **Current build:** Build 2 complete · **Repo:** github.com/anjam775/WaterDamageGrandRapidsMI
 
 ## Project at a glance
 
@@ -18,26 +18,31 @@
 | Hosting | Cloudflare Pages: no build command, output directory `public` (not connected yet) |
 | Form | Contact form to `/api/lead` to Resend. Needs `RESEND_API_KEY` and `LEAD_TO_EMAIL` |
 
-## Previous step: niche research (done)
-Sump pump installation was rejected as a standalone site; water damage was chosen. Brand checked and changed from Grand Rapids Dry Pros.
+## Previous step: Build 1 (done)
+Home, services hub, 6 service pages (about 1,480 to 1,830 words), about, contact, 5 legal and policy pages, 404.
 
-## Current step: Build 1 (done)
-16 pages: home, services hub, 6 service pages, about, contact, disclaimer, editorial policy, privacy, terms, accessibility, 404.
+## Current step: Build 2, location pages (done)
+Locations hub plus 6 area pages. The site now has 23 pages, with 22 URLs in the sitemap.
 
-| Page | Words |
-|---|---|
-| Home | 1,636 |
-| Sump pump failure cleanup | 1,811 |
-| Flooded basement cleanup | 1,674 |
-| Emergency water removal | 1,470 |
-| Burst pipe water damage | 1,605 |
-| Sewage backup cleanup | 1,693 |
-| Water damage repair | 1,506 |
+| Page | Words | Unique vs other area pages |
+|---|---|---|
+| Locations hub | 324 | n/a |
+| Wyoming | 1,094 | 97% |
+| Kentwood | 1,079 | 97% |
+| Walker | 993 | 96% |
+| Grandville | 1,081 | 97% |
+| East Grand Rapids | 1,036 | 97% |
+| Hudsonville and Jenison | 1,178 | 96% |
 
-Checks: audit 0 issues; no horizontal scroll or console errors at 360, 768 and 1280 px; service pages at reading grade 5 to 6; each service page has 5 or more in-text inbound links.
+Also done: Locations added to the menu and footer; every area page has 4 in-text links from other pages; the sewage page was corrected (Walker uses Grand Rapids sewers); footer color and phone table layout fixed.
 
-## Coming next: Build 2, location pages
-Check demand, then build Wyoming, Kentwood, Walker, Grandville, East Grand Rapids, and Hudsonville and Jenison, plus the locations hub.
+Checks: audit 0 issues; no horizontal scroll or console errors at 360, 768 and 1280 px.
+
+## Coming next: Build 3, blog hub and first 4 guides
+1. Does insurance cover sump pump failure in Michigan?
+2. Who pays for a sewer backup in Grand Rapids? (45-day rule)
+3. How to dry out a wet basement
+4. Frozen pipes in Grand Rapids: prevention and first steps
 
 ## Needed from owner before launch
 1. LeadSmart: do sump failure and basement groundwater calls qualify? What is the rate, and what makes a call payable?
