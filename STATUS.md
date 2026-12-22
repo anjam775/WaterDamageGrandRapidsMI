@@ -36,6 +36,9 @@ Also done: Glossary added to the footer; first mentions of glossary terms link a
 
 Checks: audit 0 issues; no horizontal scroll or console errors at 360, 768 and 1280 px.
 
+## Update after Build 4: contextual source links (done)
+Sources were listed at the bottom of each page, but almost none were linked in the text. Every guide now has 4 to 7 in-text external links, and the home, service and area pages have 3 to 6, placed on the relevant words. The audit fails if a guide drops below 3 external links, another content page below 2, or any of them below 4 internal links.
+
 ## Coming next: launch
 The planned content is complete. The next step is to put the site live, using the list below. After that, Build 5 is a review of real search data.
 

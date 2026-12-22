@@ -40,3 +40,4 @@ Every step is logged here, newest last.
 | 34 | 2026-12-22 | Build 4: internal links | Guide links added on home, all service pages, 5 area pages and older guides | 8 to 13 in-text links per guide | Audit |
 | 35 | 2026-12-22 | Build 4: audit | Automated audit, reading level, glossary links, browser check at 360, 768 and 1280 px | Fixed cover titles running off the edge and glossary links inside cards. Final: 0 issues | Push |
 | 36 | 2026-12-22 | Build 4: push | All files committed and pushed to `main` | Build 4 in repo | Launch: domain, phone, hosting, LeadSmart review |
+| 37 | 2026-12-22 | Links: owner request | Counted in-text links on every page. Internal links were in place, but most sources were linked only in the Sources list | Added contextual external links on 21 pages; linking rule added to PLAN.md and enforced by the audit. 0 issues | Launch |

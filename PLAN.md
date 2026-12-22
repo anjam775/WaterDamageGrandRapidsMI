@@ -54,6 +54,12 @@ Volumes are Semrush totals for "water damage" + town. "0" means Semrush has no d
 
 **Pricing rule:** the cost guide prints no dollar averages, because the site says it does not publish prices and LeadSmart reviews that wording. It explains the cost factors and links to the published national figures. If LeadSmart allows cited averages, add them to the first section.
 
+## Linking rule (every page, every build)
+- Link each source where it is mentioned, on the relevant words, and keep it in the Sources list too.
+- External links go to the exact page, open in a new tab and use `rel="noopener"`. Link a given source once per page.
+- Do not link to local restoration competitors.
+- Link internally to the matching service, area, guide or glossary term with descriptive words.
+
 ## Later builds
 - Build 5 (after launch): submit the sitemap, then review Search Console data after about 60 days and refresh pages by query.
 - Guide ideas still open: mold after water damage in Michigan; what to do in the first hour. Check keywords first.

@@ -140,6 +140,17 @@ def main():
                 issues.append((rel, f"'licensed {m.group(1)}' usage"))
         for n in set(re.findall(r"\(?\b\d{3}\)?[ -]\d{3}-\d{4}", visible)) - {"(800) 555-0199"}:
             issues.append((rel, f"other phone number {n}"))
+        # Contextual links: guides, services, areas and home need in-text links, not only a Sources list.
+        if rel == "/" or re.match(r"/(blog|services|locations)/[^/]+/$", rel):
+            copy = html[html.find("<main"):html.find("</main>")].split('<ul class="sources">')[0]
+            copy = re.sub(r'<div class="card.*?</div>', "", copy, flags=re.S)
+            ext = re.findall(r'<a href="https?://[^>]*>', copy)
+            inn = [h for h in re.findall(r'<a href="(/[^"]*)"', copy) if not h.startswith("/glossary/")]
+            need = 3 if rel.startswith("/blog/") else 2
+            if len(ext) < need: issues.append((rel, f"only {len(ext)} in-text external links"))
+            if len(inn) < 4: issues.append((rel, f"only {len(inn)} in-text internal links"))
+            if any('rel="noopener"' not in e for e in ext): issues.append((rel, "external link without rel"))
+            print(f"LINKS {rel} in-text internal {len(inn)} external {len(ext)}")
         if "Referral disclosure:" not in html:
             issues.append((rel, "missing referral disclosure"))
         words = len(main_text(html).split())
