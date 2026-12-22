@@ -138,6 +138,8 @@ def main():
         for m in re.finditer(r"licensed\s+(\w+)", visible, re.I):
             if m.group(1).lower() not in ("plumber", "plumbers", "plumbing", "contractor", "contractors", "by"):
                 issues.append((rel, f"'licensed {m.group(1)}' usage"))
+        for n in set(re.findall(r"\(?\b\d{3}\)?[ -]\d{3}-\d{4}", visible)) - {"(800) 555-0199"}:
+            issues.append((rel, f"other phone number {n}"))
         if "Referral disclosure:" not in html:
             issues.append((rel, "missing referral disclosure"))
         words = len(main_text(html).split())

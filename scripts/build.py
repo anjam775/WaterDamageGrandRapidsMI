@@ -39,6 +39,7 @@ NAV = [
     ("/", "Home"),
     ("/services/", "Services"),
     ("/locations/", "Locations"),
+    ("/blog/", "Guides"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
 ]
@@ -144,6 +145,7 @@ def glossary_link(html, limit=4):
 FOOTER_LINKS = [
     ("/services/", "Services"),
     ("/locations/", "Locations"),
+    ("/blog/", "Guides"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
     ("/disclaimer/", "Disclaimer"),
@@ -402,7 +404,7 @@ def render(meta, body):
         })
     if meta.get("sources"):
         webpage["citation"] = [{"@type": "CreativeWork", "name": n, "url": u} for n, u in meta["sources"]]
-        src = "".join(f'<li><a href="{u}" rel="noopener">{n}</a></li>' for n, u in meta["sources"])
+        src = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{n}</a></li>' for n, u in meta["sources"])
         note = "" if meta.get("post") else f'<p class="note">Last reviewed {SITE["updated_human"]}. This page is general information, not professional, insurance or legal advice. See the <a href="/editorial-policy/">editorial policy</a>.</p>'
         body = body.replace("{{SOURCES}}", f'<h2>Sources</h2><ul class="sources">{src}</ul>{note}')
     if meta.get("post"):
@@ -523,12 +525,13 @@ def make_cover(m):
     lines = textwrap.wrap(_h.unescape(m["h1"]), 30)[:3]
     tspans = "".join(f'<tspan x="80" dy="{0 if i == 0 else 76}">{_h.escape(l)}</tspan>' for i, l in enumerate(lines))
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
-<rect width="1200" height="630" fill="#232a5c"/><path d="M0 560 H760 a70 70 0 0 1 70 70" fill="none" stroke="#3a4490" stroke-width="56"/>
-<path d="M0 560 H760 a70 70 0 0 1 70 70" fill="none" stroke="#ff9a6b" stroke-width="7" stroke-dasharray="24 16"/>
-<rect x="80" y="70" width="{40 + 16*len(m["post"]["category"])}" height="46" rx="23" fill="#ff9a6b"/>
-<text x="100" y="101" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#232a5c">{_h.escape(m["post"]["category"])}</text>
+<rect width="1200" height="630" fill="#232a5c"/><path d="M0 560c100-50 200-50 300 0s200 50 300 0 200-50 300 0 200 50 300 0v70H0z" fill="#34409a"/>
+<path d="M0 585c100-40 200-40 300 0s200 40 300 0 200-40 300 0 200 40 300 0" fill="none" stroke="#ff9a6b" stroke-width="7"/>
+<path transform="translate(0 340)" d="M1070 60c30 39 48 64 48 88a48 48 0 0 1-96 0c0-24 18-49 48-88z" fill="#8fd0f2"/>
+<rect x="80" y="70" width="{44 + 16*len(_h.unescape(m["post"]["category"]))}" height="46" rx="23" fill="#ff9a6b"/>
+<text x="100" y="101" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#232a5c">{m["post"]["category"]}</text>
 <text x="80" y="220" font-family="DejaVu Sans" font-size="62" font-weight="bold" fill="#ffffff">{tspans}</text>
-<text x="80" y="505" font-family="DejaVu Sans" font-size="28" fill="#ff9a6b" font-weight="bold">Rapids Water Cleanup · Guides</text>
+<text x="80" y="490" font-family="DejaVu Sans" font-size="28" fill="#ff9a6b" font-weight="bold">Rapids Water Cleanup · Guides</text>
 </svg>'''
     svg_path = out / "cover.svg"
     svg_path.write_text(svg)

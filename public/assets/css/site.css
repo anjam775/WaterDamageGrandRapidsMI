@@ -71,3 +71,4 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--copper-lt);outline-of
 .diagram{margin:0 0 20px}.diagram svg{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}.diagram figcaption{font-size:15px;color:var(--muted);margin-top:8px}
 .narrow>h2:not(:first-child){margin-top:42px}.cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
 @media(max-width:600px){table{font-size:15px}th,td{padding:9px 8px!important;overflow-wrap:normal}}
+.card .post-cat{color:#fff;margin:0 0 8px}

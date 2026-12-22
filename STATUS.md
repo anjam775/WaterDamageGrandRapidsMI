@@ -1,6 +1,6 @@
 # STATUS: Rapids Water Cleanup (waterdamagegrandrapidsmi.com)
 
-**Last updated:** 2026-12-22 · **Current build:** Build 2 complete · **Repo:** github.com/anjam775/WaterDamageGrandRapidsMI
+**Last updated:** 2026-12-22 · **Current build:** Build 3 complete · **Repo:** github.com/anjam775/WaterDamageGrandRapidsMI
 
 ## Project at a glance
 
@@ -18,31 +18,25 @@
 | Hosting | Cloudflare Pages: no build command, output directory `public` (not connected yet) |
 | Form | Contact form to `/api/lead` to Resend. Needs `RESEND_API_KEY` and `LEAD_TO_EMAIL` |
 
-## Previous step: Build 1 (done)
-Home, services hub, 6 service pages (about 1,480 to 1,830 words), about, contact, 5 legal and policy pages, 404.
+## Previous step: Build 2, location pages (done)
+Locations hub plus Wyoming, Kentwood, Walker, Grandville, East Grand Rapids, Hudsonville and Jenison (about 1,000 to 1,180 words each, 96 to 97% unique).
 
-## Current step: Build 2, location pages (done)
-Locations hub plus 6 area pages. The site now has 23 pages, with 22 URLs in the sitemap.
+## Current step: Build 3, guides (done)
+Guide hub plus 4 guides. The site now has 28 pages, with 27 URLs in the sitemap.
 
-| Page | Words | Unique vs other area pages |
+| Guide | Words | Reading grade |
 |---|---|---|
-| Locations hub | 324 | n/a |
-| Wyoming | 1,094 | 97% |
-| Kentwood | 1,079 | 97% |
-| Walker | 993 | 96% |
-| Grandville | 1,081 | 97% |
-| East Grand Rapids | 1,036 | 97% |
-| Hudsonville and Jenison | 1,178 | 96% |
+| Does homeowners insurance cover sump pump failure in Michigan? | 1,750 | 6 |
+| Is the city responsible for a sewer backup? | 1,753 | 6 |
+| How to dry out a flooded basement | 2,112 | 5 |
+| Frozen pipes in Grand Rapids | 1,983 | 5 |
 
-Also done: Locations added to the menu and footer; every area page has 4 in-text links from other pages; the sewage page was corrected (Walker uses Grand Rapids sewers); footer color and phone table layout fixed.
+Also done: Guides added to the menu and footer; guide cards on every service page; 6 or 7 in-text links to each guide; utility phone numbers replaced with links, so (800) 555-0199 is the only phone number on the site; the audit now checks for this.
 
 Checks: audit 0 issues; no horizontal scroll or console errors at 360, 768 and 1280 px.
 
-## Coming next: Build 3, blog hub and first 4 guides
-1. Does insurance cover sump pump failure in Michigan?
-2. Who pays for a sewer backup in Grand Rapids? (45-day rule)
-3. How to dry out a wet basement
-4. Frozen pipes in Grand Rapids: prevention and first steps
+## Coming next: Build 4, glossary and guides 5 to 8
+Glossary of 50+ terms linked from every page, then guides on cost factors, drying time, burst pipe insurance and ice dams (keywords to be checked first).
 
 ## Needed from owner before launch
 1. LeadSmart: do sump failure and basement groundwater calls qualify? What is the rate, and what makes a call payable?

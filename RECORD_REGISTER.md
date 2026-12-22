@@ -24,3 +24,11 @@ Every step is logged here, newest last.
 | 18 | 2026-12-22 | Build 2: correction | Build 1 sewage page told Walker owners not to use Grand Rapids 311. Walker is on Grand Rapids sewers | Text corrected and linked to the areas table | Audit |
 | 19 | 2026-12-22 | Build 2: audit | Automated audit, uniqueness, inbound links, browser check at 360, 768 and 1280 px | Fixed 2 banned words, one broken sentence, leftover green footer color, phone table layout. Final: 0 issues | Push |
 | 20 | 2026-12-22 | Build 2: push | All files committed and pushed to `main` | Build 2 in repo | Build 3: blog hub and 4 guides |
+| 21 | 2026-12-22 | Build 3: criteria review | Read the "Blog Post Criteria & SEO Writing Prompt" doc | Post structure, one-phone rule and opened-sources rule applied | Keywords |
+| 22 | 2026-12-22 | Build 3: keywords | Semrush website: sump insurance, sewer responsibility, drying, frozen pipes | "is city responsible for sewer backup" 170/mo at KD 1; "who pays sewer backup" has no data | Sources |
+| 23 | 2026-12-22 | Build 3: sources and benchmarks | Opened Public Act 222 text, state insurance pages, extension, EPA and Red Cross guidance, city water rules. Read 3 competitor pages for length | FEMA pumping page would not open, so Missouri Extension is cited instead | Guides |
+| 24 | 2026-12-22 | Build 3: guides | Guide hub and 4 guides with covers, FAQ and article schema | 28 pages, 27 URLs in sitemap | Links |
+| 25 | 2026-12-22 | Build 3: site-wide links | Guide links on home, service and area pages; guide cards on service pages; Guides in menu | 6 to 7 in-text links per guide | Correction |
+| 26 | 2026-12-22 | Build 3: correction | Build 2 listed city utility phone numbers, which breaks the one-phone rule | Replaced with links to each utility page; audit now flags any other number | Audit |
+| 27 | 2026-12-22 | Build 3: audit | Automated audit, reading level, link count, browser check at 360, 768 and 1280 px | Two guides extended to competitor length; fixed unreadable card labels and cover overlap. Final: 0 issues | Push |
+| 28 | 2026-12-22 | Build 3: push | All files committed and pushed to `main` | Build 3 in repo | Build 4: glossary and guides 5 to 8 |
